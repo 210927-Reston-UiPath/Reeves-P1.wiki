@@ -1,7 +1,6 @@
 Welcome to the Reeves-P1 wiki!
 # P1
 ## Deadline
-* 
 ***
 Thursday, October 28, 2021
 * @ 10 EST
