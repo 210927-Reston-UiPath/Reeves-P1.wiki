@@ -44,5 +44,5 @@ Say hello to RoSATron 2.0. Your robot shopping assistant! Helping you with your 
 
 ## Tech Stack
 - [UiPath Studio](https://academy.uipath.com/static-page/5)
-- [PostgreSQL/SQL Server] (https://www.tutorialspoint.com/postgresql/index.htm)
-- [HTML, CSS, JS] (https://www.w3schools.com/)
+- [PostgreSQL/SQL Server](https://www.tutorialspoint.com/postgresql/index.htm)
+- [HTML, CSS, JS](https://www.w3schools.com/)
